@@ -14,6 +14,6 @@
 12. **USB ESD Protection Array**: USBLC6-2SC6 (U5)
 13. **SWD Debug Header**: Conn_02x05_Odd_Even (J1)
     
-![scheme](./images/STM32H7_scheme)
-![pcb](./images/STM32H7_PCB)
+![scheme](./images/STM32H7_scheme.svg)
+![pcb](./images/STM32H7_PCB.png)
 
